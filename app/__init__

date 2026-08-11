@@ -1,0 +1,15 @@
+from app.planner import PlannerAgent
+from app.projects import ProjectRegistry
+from app.orchestrator import Orchestrator
+from app.memory import MemoryManager
+from app.tasks import TaskManager
+from app.budget import BudgetManager
+from app.models.registry import ModelRegistry
+from app.models.mock_provider import MockModelProvider
+from app.models.router import ModelRouter
+from app.agents.developer import DeveloperAgent
+from app.agents.researcher import ResearcherAgent
+from app.agents.tester import TesterAgent
+from app.agents.reviewer import ReviewerAgent
+
+# This module ensures top-level imports work for tests
